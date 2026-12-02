@@ -1,36 +1,16 @@
-# Лабораторна робота 11 — Розробка і валідація форм на React
+# React + Vite
 
-Форма з перевіркою полів за допомогою бібліотеки React Hook Form.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## Можливості
+Currently, two official plugins are available:
 
-- поле Login: обов'язкове, лише латинські літери, цифри та `_`;
-- поле First Name: обов'язкове, мінімум 5 символів;
-- поле Last Name: обов'язкове, від 5 до 25 символів;
-- перевірка відбувається лише під час натискання кнопки «Відправити» (`mode` і `reValidateMode` — `onSubmit`);
-- виведення повідомлень про помилки під кожним полем;
-- після успішної відправки дані виводяться в консоль, а форма скидається до значень First Name: «Пам’ятай», Last Name: «Про курсову роботу».
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Структура
+## React Compiler
 
-- `src/App.jsx` — форма, правила валідації, обробка відправки та скидання;
-- `src/components/ErrorMessage.jsx` — повідомлення про помилку з іконкою;
-- `src/components/ErrorMessage.css` — стилі повідомлення про помилку;
-- `src/index.css` — загальні стилі форми.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Технології
+## Expanding the Oxlint configuration
 
-React, Vite, React Hook Form, react-icons.
-
-## Запуск
-
-```bash
-npm install
-npm run dev
-```
-
-Збірка:
-
-```bash
-npm run build
-```
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
